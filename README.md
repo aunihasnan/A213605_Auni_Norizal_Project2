@@ -19,7 +19,7 @@ This project is developed based on SDG 4: Quality Education, with the aim of enc
 
 **Community Garden** – Share study achievements with others.
 
-**Daily Motivation **– Get motivational quotes.
+**Daily Motivation** – Get motivational quotes.
 
 **About** – Information about FocusBloom.
 
