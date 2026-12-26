@@ -1,10 +1,73 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My e-Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8e2458">
+<title>A213605 | Auni Fatinah — e-Portfolio</title>
+<style>
+:root{--pink:#d95791;--deep:#8e2458;--soft:#fff0f6;--line:#f1c9da;--ink:#302631;--muted:#746875}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff8fb;color:var(--ink);font:16px/1.65 "Segoe UI",Arial,sans-serif}
+a{color:var(--deep);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+nav{max-width:1100px;margin:auto;padding:13px 22px;display:flex;justify-content:space-between;gap:18px;align-items:center}
+.brand{font-weight:800;color:var(--deep)}.links{display:flex;flex-wrap:wrap;gap:15px}.links a{font-size:.9rem;font-weight:600;color:#5d4b59}
+main{max-width:1100px;margin:auto;padding:32px 22px 65px}
+.hero{display:grid;grid-template-columns:1.5fr .8fr;gap:28px;align-items:center;padding:48px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#fff,#fff0f6);box-shadow:0 12px 35px #69254812}
+.eyebrow{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--deep);font-weight:800}
+h1{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.12;margin:12px 0}h1 span{color:var(--deep)}
+h2{font-size:1.9rem;margin:0}h3{margin:0 0 8px}p{margin:9px 0;color:var(--muted)}
+.profile,.card{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 12px 35px #6925480d}
+.profile{text-align:center}.flower{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-size:2.8rem;margin:0 auto 12px}
+.profile strong{display:block}.meta{text-align:left;border-top:1px solid var(--line);margin-top:15px;padding-top:12px;font-size:.9rem}
+section{margin-top:58px}.head{margin-bottom:20px}.intro{max-width:750px}
+.grid,.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tag{display:inline-block;background:var(--soft);border:1px solid var(--line);color:var(--deep);border-radius:30px;padding:3px 10px;font-size:.76rem;font-weight:700}
+.btn{display:inline-block;background:var(--deep);color:white;padding:8px 14px;border-radius:9px;font-weight:700;font-size:.88rem;margin:8px 7px 0 0}
+.btn.alt{background:white;color:var(--deep);border:1px solid var(--line)}
+.video{aspect-ratio:16/9;width:100%;margin:13px 0;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:var(--soft)}
+.video iframe{width:100%;height:100%;border:0}.placeholder{height:100%;display:grid;place-items:center;text-align:center;padding:18px;color:var(--deep)}
+.sdg{border-left:5px solid var(--pink)}.skills{display:flex;flex-wrap:wrap;gap:9px}.skills span{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:7px 11px;color:#70415a;font-size:.9rem}
+.note{font-size:.85rem;border:1px dashed var(--line);border-radius:9px;padding:11px;background:#fff8fb}
+footer{text-align:center;background:white;border-top:1px solid var(--line);padding:25px;color:var(--muted);font-size:.88rem}
+@media(max-width:740px){nav{align-items:flex-start;flex-direction:column}.hero,.grid,.two{grid-template-columns:1fr}.hero{padding:28px 22px}main{padding:20px 14px 50px}section{margin-top:45px}}
+</style>
 </head>
 <body>
-    <h1>My e-Portfolio</h1>
-    <p>Coming soon!</p>
-</body>
-</html>
+<header><nav><a class="brand" href="#home">A213605 · e-Portfolio</a><div class="links">
+<a href="#home">Home</a><a href="#labs">Labs</a><a href="#projects">Projects</a><a href="#reflection">Reflection</a><a href="#skills">Skills</a><a href="#resources">Resources</a>
+</div></nav></header>
+<main>
+<section class="hero" id="home" style="margin-top:0">
+<div><div class="eyebrow">Mobile Application Programming · 2026</div>
+<h1>Hello, I'm <span>Auni Fatinah.</span></h1>
+<p>Welcome to my e-Portfolio. This page brings together my work and learning progress throughout the Mobile Application Programming course, from the early interface labs to the development of FocusBloom.</p>
+<a class="btn" href="#projects">Explore my projects</a><a class="btn alt" href="#labs">View lab work</a></div>
+<aside class="profile"><div class="flower" aria-hidden="true">🌸</div><strong>Auni Fatinah Binti Nor Hasnan Norizal</strong><small>Bachelor of Computer Science</small>
+<div class="meta"><div><b>Matric No.:</b> 213605</div><div><b>Instructor:</b> Norizal</div><div><b>Course:</b> TM2213</div><div><b>SDG:</b> 4 — Quality Education</div></div></aside>
+</section>
+<section id="about"><div class="head"><div class="eyebrow">Profile</div><h2>About this portfolio</h2></div>
+<div class="two"><article class="card"><h3>Introduction</h3><p>I am a Bachelor of Computer Science student. This portfolio records the practical work I completed in Mobile Application Programming and the skills I developed while learning Android app development.</p></article>
+<article class="card"><h3>Learning goals</h3><p>My goals are to become more confident in building Android interfaces, handling user interaction and navigation, working with databases and APIs, and integrating device features into an application.</p></article></div>
+<article class="card sdg" style="margin-top:18px"><span class="tag">SDG 4 · Quality Education</span><h3 style="margin-top:12px">Why I chose this SDG</h3><p>I chose SDG 4 because education should be accessible, supportive and engaging. FocusBloom relates to this goal by helping students organise their study activities, build focus habits and stay motivated while learning.</p></article></section>
+<section id="labs"><div class="head"><div class="eyebrow">Coursework</div><h2>Laboratory work</h2><p class="intro">The following labs show my progress through the main concepts covered in the course.</p></div><div class="grid">
+<article class="card"><span class="tag">Lab 1 · UI</span><h3>Building the user interface</h3><p>This lab introduced the basics of creating an interface with Jetpack Compose. I practised arranging UI components and applying styling to make a screen clear and consistent.</p><div class="video"><iframe src="https://www.youtube.com/embed/fGK1UQ-KvCU" title="Lab 1 UI video" loading="lazy" allowfullscreen></iframe></div><p><b>Reflection:</b> I learned how the layout and appearance of an app affect the way users understand and use it. It gave me a starting point for designing my own application screens.</p><a class="btn alt" href="https://youtu.be/fGK1UQ-KvCU" target="_blank" rel="noopener">Open video</a></article>
+<article class="card"><span class="tag">Lab 2 · Interaction</span><h3>Adding user interaction</h3><p>This lab focused on making interface elements respond to user actions and understanding how interaction and state work in an application.</p><div class="video"><iframe src="https://www.youtube.com/embed/yaoQndF5eXY" title="Lab 2 Interaction video" loading="lazy" allowfullscreen></iframe></div><p><b>Reflection:</b> I learned that an interface should do more than display information. It should respond properly to what users tap or enter.</p><a class="btn alt" href="https://youtu.be/yaoQndF5eXY" target="_blank" rel="noopener">Open video</a></article>
+<article class="card"><span class="tag">Lab 3 · Material Design</span><h3>Applying Material Design</h3><p>This lab explored Material Design components and styling to create a more consistent and familiar user experience.</p><div class="video"><iframe src="https://www.youtube.com/embed/2KEz6hjjE2o" title="Lab 3 Material Design video" loading="lazy" allowfullscreen></iframe></div><p><b>Reflection:</b> I became more aware of visual consistency and how components can make an application easier to navigate and understand.</p><a class="btn alt" href="https://youtu.be/2KEz6hjjE2o" target="_blank" rel="noopener">Open video</a></article>
+<article class="card"><span class="tag">Lab 4 · Navigation</span><h3>Moving between screens</h3><p>This lab introduced navigation between different screens and organising routes within a multi-screen application.</p><div class="video"><iframe src="https://www.youtube.com/embed/688aL6ZsMfM" title="Lab 4 Navigation video" loading="lazy" allowfullscreen></iframe></div><p><b>Reflection:</b> I learned how navigation connects the different parts of an app. Planning the flow between screens helps make an application easier to use.</p><a class="btn alt" href="https://youtu.be/688aL6ZsMfM" target="_blank" rel="noopener">Open video</a></article>
+<article class="card"><span class="tag">Lab 5 · Room Database</span><h3>Storing data locally</h3><p>This lab introduced Room Database and the use of entities, DAOs and database components to store information on a device.</p><div class="video"><iframe src="https://www.youtube.com/embed/-FUtcoDZhm8" title="Lab 5 Room Database video" loading="lazy" allowfullscreen></iframe></div><p><b>Reflection:</b> I learned how an application can keep data available locally. This became useful when developing FocusBloom features that retain tasks and completed sessions.</p><a class="btn alt" href="https://youtu.be/-FUtcoDZhm8" target="_blank" rel="noopener">Open video</a></article>
+</div><p class="note">Add clear screenshots of each lab before submission if required by the course rubric.</p></section>
+<section id="projects"><div class="head"><div class="eyebrow">Application development</div><h2>Project submissions</h2><p class="intro">FocusBloom developed from an initial study timer concept into a more complete study productivity application.</p></div><div class="grid">
+<article class="card"><span class="tag">Project 1</span><h3>FocusBloom — Initial version</h3><p><b>Problem:</b> Students may find it difficult to stay focused and maintain a consistent study routine.</p><p><b>Solution:</b> The initial FocusBloom concept used a Pomodoro timer and a flower-growing idea to make study sessions more engaging.</p><p><b>Lessons learned:</b> I gained experience creating an Android interface with Kotlin and Jetpack Compose, and learned to organise the basic structure and features of an app.</p><div class="video"><iframe src="https://www.youtube.com/embed/G0IiKF7sOFs" title="Project 1 FocusBloom VSR" loading="lazy" allowfullscreen></iframe></div><a class="btn alt" href="https://youtu.be/G0IiKF7sOFs" target="_blank" rel="noopener">Open VSR</a><p class="note">Project 1 source code was submitted as a ZIP file through Google Drive.</p></article>
+<article class="card"><span class="tag">Project 2</span><h3>FocusBloom — Advanced version</h3><p><b>Problem:</b> Students need more than a timer to organise study tasks, track progress and stay motivated.</p><p><b>Solution:</b> The upgraded FocusBloom adds local data storage, cloud sharing, motivational quotes from an API and location features when a focus session is completed.</p><p><b>Lessons learned:</b> This project helped me practise integrating Room Database, Firebase Firestore, Retrofit and GPS location services into one Android application.</p><div class="video"><div class="placeholder"><div><b>Project 2 VSR</b><br>Video link will be added after the VSR is uploaded to YouTube as Unlisted.</div></div></div><a class="btn" href="https://github.com/aunihasnan/A213605_Auni_Norizal_Project2" target="_blank" rel="noopener">View on GitHub</a><p class="note">Add the Project 2 YouTube VSR link when it is ready.</p></article>
+</div></section>
+<section id="reflection"><div class="head"><div class="eyebrow">Looking back</div><h2>Reflection & learning journey</h2></div><article class="card"><p>Throughout this course, I gradually became more familiar with Android application development. The laboratory sessions helped me understand the basics of interface design, interaction, Material Design, navigation and local data storage. When developing FocusBloom, I had the opportunity to bring these concepts together and explore more advanced features such as Firebase, API integration and GPS.</p><p>There were challenges along the way, especially when connecting different components and making sure they worked together. Working through these issues helped me become more patient and more confident in reading code, testing features and solving problems. Overall, this course gave me a better understanding of the process of developing a mobile application from its initial design to a more complete product.</p></article></section>
+<section id="skills"><div class="head"><div class="eyebrow">Technical development</div><h2>Skills & technology</h2><p class="intro">Tools and concepts I worked with during the course.</p></div><article class="card"><div class="skills"><span>Kotlin</span><span>Jetpack Compose</span><span>Android Studio</span><span>Room Database</span><span>Firebase Firestore</span><span>Retrofit</span><span>REST API</span><span>GPS / Location Services</span><span>GitHub</span><span>UI Design</span><span>Navigation</span><span>Debugging</span></div></article></section>
+<section id="resources"><div class="head"><div class="eyebrow">References</div><h2>Resources & acknowledgement</h2></div><div class="grid">
+<article class="card"><h3>APIs, libraries & tools</h3><ul><li><a href="https://developer.android.com/jetpack/compose" target="_blank" rel="noopener">Jetpack Compose documentation</a></li><li><a href="https://developer.android.com/training/data-storage/room" target="_blank" rel="noopener">Room Database documentation</a></li><li><a href="https://firebase.google.com/docs/firestore" target="_blank" rel="noopener">Firebase Firestore documentation</a></li><li><a href="https://square.github.io/retrofit/" target="_blank" rel="noopener">Retrofit documentation</a></li><li><a href="https://zenquotes.io/" target="_blank" rel="noopener">ZenQuotes API</a></li></ul></article>
+<article class="card"><h3>AI assistance acknowledgement</h3><p>AI tools were used as learning support during the development process, including help with understanding programming concepts, troubleshooting errors and improving written explanations. The application implementation and final project decisions were reviewed and carried out as part of my coursework.</p></article>
+</div></section>
+</main>
+<footer><b>Auni Fatinah Binti Nor Hasnan Norizal</b><br>Matric No. 213605 · Bachelor of Computer Science · TM2213<br>© 2026 · Mobile Application Programming e-Portfolio</footer>
+</body></html>
