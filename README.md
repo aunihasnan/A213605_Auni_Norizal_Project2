@@ -5,51 +5,34 @@ FocusBloom is a study productivity app developed for the Mobile Application Prog
 
 This project is developed based on SDG 4: Quality Education, with the aim of encouraging better study habits and making learning more organised and enjoyable.
 
-Features
+**Features**
 
-Home – Main page to access the app's features.
+**Home** – Main page to access the app's features.
+**Summary** – View completed study sessions and study progress.
+**Planner** – Organise study schedules.
+**Tasks **– Add and manage study tasks.
+**Collection** – Collect flowers by completing focus sessions.
+**Community Garden** – Share study achievements with others.
+**Daily Motivation **– Get motivational quotes.
+**About** – Information about FocusBloom.
 
-Summary – View completed study sessions and study progress.
+**Technologies Used**
 
-Planner – Organise study schedules.
+-Kotlin
+-Jetpack Compose
+-Room Database
+-Firebase Firestore
+-Retrofit
+-ZenQuotes API
+-GPS / Location Services
 
-Tasks – Add and manage study tasks.
+**Setup**
 
-Collection – Collect flowers by completing focus sessions.
-
-Community Garden – Share study achievements with others.
-
-Daily Motivation – Get motivational quotes.
-
-About – Information about FocusBloom.
-
-Technologies Used
-
-Kotlin
-
-Jetpack Compose
-
-Room Database
-
-Firebase Firestore
-
-Retrofit
-
-ZenQuotes API
-
-GPS / Location Services
-
-Setup
-
-Clone or download this repository.
-
-Open the project in Android Studio.
-
-Allow Gradle to sync.
-
-Configure your own Firebase project and place the required google-services.json file inside the app folder.
-
-Run the application using an Android emulator or Android device.
+1.Clone or download this repository.
+2.Open the project in Android Studio.
+3.Allow Gradle to sync.
+4.Configure your own Firebase project and place the required google-services.json file inside the app folder.
+5.Run the application using an Android emulator or Android device.
 
 Note: Firebase configuration is not included in this repository. An internet connection is required for Firebase and API features.
 
