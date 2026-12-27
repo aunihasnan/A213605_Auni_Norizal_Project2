@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
 <html lang="en">
  <head>
   <meta charset="utf-8"/>
@@ -310,6 +309,51 @@
       text-align: center;
     }
 
+
+    .screenshot-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin: 18px 0 22px;
+    }
+    .screenshot-item {
+      margin: 0;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: #fff9fc;
+    }
+    .screenshot-item img {
+      display: block;
+      width: 100%;
+      max-height: 520px;
+      object-fit: contain;
+      object-position: top center;
+      border-radius: 8px;
+      background: #f8edf2;
+    }
+    .screenshot-item figcaption {
+      padding: 9px 2px 2px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+    .screenshot-item figcaption strong {
+      display: block;
+      color: var(--deep);
+      margin-bottom: 3px;
+    }
+    .section-note {
+      margin: 12px 0 0;
+      padding: 12px 14px;
+      border-left: 4px solid var(--pink);
+      border-radius: 8px;
+      background: var(--soft);
+      color: #654b5c;
+      font-size: 0.88rem;
+    }
+    .project-links { margin-top: 12px; }
+
     @media (max-width: 740px) {
       nav {
         align-items: flex-start;
@@ -390,9 +434,9 @@
      </a>
     </div>
     <aside class="profile">
-     <img alt="Profile photo of Auni Fatinah" class="profile-photo" decoding="async" loading="eager" src="auni-profile.jpg"/>
+     <img alt="Profile photo of Auni Fatinah" class="profile-photo" decoding="async" loading="eager" src="assets/auni-profile.jpg"/>
      <strong>
-      Auni Fatinah Binti Nor Hasnan
+      Auni Fatinah Binti Nor Hasnan 
      </strong>
      <small>
       Bachelor of Computer Science
@@ -408,7 +452,7 @@
        <b>
         Instructor:
        </b>
-       Dr Norizal
+       Norizal
       </div>
       <div>
        <b>
@@ -487,7 +531,11 @@
       <p>
        This lab introduced the basics of creating an interface with Jetpack Compose. I practised arranging UI components and applying styling to make a screen clear and consistent.
       </p>
-      <div class="video">
+      <div class="screenshot-gallery" aria-label="Lab screenshots">
+<figure class="screenshot-item"><img src="assets/lab1-home.png" alt="Figure 1: Initial Application Interface" loading="lazy"><figcaption><strong>Figure 1: Initial Application Interface</strong>The FocusBloom Home Screen showing the Pomodoro timer, plant illustration, session title field, focus duration and Start Focus button.</figcaption></figure>
+<figure class="screenshot-item"><img src="assets/lab1-dropdown.png" alt="Figure 2: Dropdown Menu and Tag Selection" loading="lazy"><figcaption><strong>Figure 2: Dropdown Menu and Tag Selection</strong>The category dropdown showing available study tags and the options to add or manage tags.</figcaption></figure>
+</div>
+<div class="video">
        <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/fGK1UQ-KvCU" title="Lab 1 UI video">
        </iframe>
       </div>
@@ -511,7 +559,12 @@
       <p>
        This lab focused on making interface elements respond to user actions and understanding how interaction and state work in an application.
       </p>
-      <div class="video">
+      <div class="screenshot-gallery" aria-label="Lab screenshots">
+<figure class="screenshot-item"><img src="assets/lab2-validation.png" alt="Figure 1: Input Validation" loading="lazy"><figcaption><strong>Figure 1: Input Validation</strong>A validation message appears when the user attempts to start a focus session without entering a session title.</figcaption></figure>
+<figure class="screenshot-item"><img src="assets/lab2-active-session.png" alt="Figure 2: Active Focus Session" loading="lazy"><figcaption><strong>Figure 2: Active Focus Session</strong>The countdown timer starts, the status message updates and the button changes to Cancel Session.</figcaption></figure>
+<figure class="screenshot-item"><img src="assets/lab2-cancel-confirmation.png" alt="Figure 3: Cancel Session Confirmation" loading="lazy"><figcaption><strong>Figure 3: Cancel Session Confirmation</strong>A confirmation dialog lets the user keep focusing or confirm cancellation of the active session.</figcaption></figure>
+</div>
+<div class="video">
        <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/yaoQndF5eXY" title="Lab 2 Interaction video">
        </iframe>
       </div>
@@ -535,7 +588,11 @@
       <p>
        This lab explored Material Design components and styling to create a more consistent and familiar user experience.
       </p>
-      <div class="video">
+      <div class="screenshot-gallery" aria-label="Lab screenshots">
+<figure class="screenshot-item"><img src="assets/lab3-about-cards.png" alt="Figure 1: Custom Theme and Card Layout" loading="lazy"><figcaption><strong>Figure 1: Custom Theme and Card Layout</strong>The About screen demonstrates the pink colour palette, typography hierarchy, rounded shapes and separate FAQ cards.</figcaption></figure>
+</div>
+<p class="section-note">Evidence shown: custom colour theme, typography, rounded shapes and FAQ Card layouts. The screenshot gallery does not claim to demonstrate the separate animation task.</p>
+<div class="video">
        <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/2KEz6hjjE2o" title="Lab 3 Material Design video">
        </iframe>
       </div>
@@ -559,7 +616,12 @@
       <p>
        This lab introduced navigation between different screens and organising routes within a multi-screen application.
       </p>
-      <div class="video">
+      <div class="screenshot-gallery" aria-label="Lab screenshots">
+<figure class="screenshot-item"><img src="assets/lab4-study-planner.png" alt="Figure 1: Study Planner Screen" loading="lazy"><figcaption><strong>Figure 1: Study Planner Screen</strong>The form allows users to enter a task title, subject, priority and deadline.</figcaption></figure>
+<figure class="screenshot-item"><img src="assets/lab4-study-tasks.png" alt="Figure 2: My Study Tasks Screen" loading="lazy"><figcaption><strong>Figure 2: My Study Tasks Screen</strong>The task list displays the entered task details, including subject, priority, deadline and status.</figcaption></figure>
+<figure class="screenshot-item"><img src="assets/lab4-home-navigation.png" alt="Figure 3: Home Screen" loading="lazy"><figcaption><strong>Figure 3: Home Screen</strong>The Home Screen is shown as the return destination after navigating from the task section.</figcaption></figure>
+</div>
+<div class="video">
        <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/688aL6ZsMfM" title="Lab 4 Navigation video">
        </iframe>
       </div>
@@ -583,7 +645,12 @@
       <p>
        This lab introduced Room Database and the use of entities, DAOs and database components to store information on a device.
       </p>
-      <div class="video">
+      <div class="screenshot-gallery" aria-label="Lab screenshots">
+<figure class="screenshot-item"><img src="assets/lab5-session-summary.png" alt="Figure 1: Session Summary" loading="lazy"><figcaption><strong>Figure 1: Session Summary</strong>Displays completed sessions, total focus time and details of individual completed sessions.</figcaption></figure>
+<figure class="screenshot-item"><img src="assets/lab5-study-tasks.png" alt="Figure 2: My Study Tasks" loading="lazy"><figcaption><strong>Figure 2: My Study Tasks</strong>Displays stored study task information, including subject, priority, deadline and progress status.</figcaption></figure>
+<figure class="screenshot-item"><img src="assets/lab5-database-inspector.png" alt="Figure 3: Room Database Inspector" loading="lazy"><figcaption><strong>Figure 3: Room Database Inspector</strong>Android Studio Database Inspector shows the FocusBloom database and its completed_sessions and study_tasks tables with stored records.</figcaption></figure>
+</div>
+<div class="video">
        <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/-FUtcoDZhm8" title="Lab 5 Room Database video">
        </iframe>
       </div>
@@ -598,9 +665,6 @@
       </a>
      </article>
     </div>
-    <p class="note">
-     Add clear screenshots of each lab before submission if required by the course rubric.
-    </p>
    </section>
    <section id="projects">
     <div class="head">
@@ -677,22 +741,16 @@
        This project helped me practise integrating Room Database, Firebase Firestore, Retrofit and GPS location services into one Android application.
       </p>
       <div class="video">
-       <div class="placeholder">
-        <div>
-         <b>
-          Project 2 VSR
-         </b>
-         <br/>
-         Video link will be added after the VSR is uploaded to YouTube as Unlisted.
-        </div>
-       </div>
+       <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/RHLwo8eHMh8" title="Project 2 FocusBloom VSR"></iframe>
+      </div>
       </div>
       <a class="btn" href="https://github.com/aunihasnan/A213605_Auni_Norizal_Project2" rel="noopener" target="_blank">
        View on GitHub
       </a>
-      <p class="note">
-       Add the Project 2 YouTube VSR link when it is ready.
+      <p class="project-links">
+       <a class="btn alt" href="https://youtu.be/RHLwo8eHMh8?si=SlW2SxtqQc6CK_cQ" rel="noopener" target="_blank">Open Project 2 VSR</a>
       </p>
+      <p class="note">Project 2 source code and setup information are available in the GitHub repository.</p>
      </article>
     </div>
    </section>
@@ -822,7 +880,7 @@
   </main>
   <footer>
    <b>
-    Auni Fatinah Binti Nor Hasnan
+    Auni Fatinah Binti Nor Hasnan 
    </b>
    <br/>
    Matric No. A213605 &middot; Bachelor of Computer Science &middot; TM2213
