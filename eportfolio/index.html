@@ -436,7 +436,7 @@
     <aside class="profile">
      <img alt="Profile photo of Auni Fatinah" class="profile-photo" decoding="async" loading="eager" src="auni-profile.jpg"/>
      <strong>
-      Auni Fatinah Binti Nor Hasnan 
+      Auni Fatinah Binti Nor Hasnan
      </strong>
      <small>
       Bachelor of Computer Science
@@ -446,7 +446,7 @@
        <b>
         Matric No.:
        </b>
-       A213605
+        A213605
       </div>
       <div>
        <b>
@@ -458,7 +458,7 @@
        <b>
         Course:
        </b>
-       TM2213
+       TTTM2213
       </div>
       <div>
        <b>
@@ -488,12 +488,51 @@
       </p>
      </article>
      <article class="card">
-      <h3>
-       Learning goals
-      </h3>
-      <p>
-       My goals are to become more confident in building Android interfaces, handling user interaction and navigation, working with databases and APIs, and integrating device features into an application.
+      <span class="tag">Project 2</span>
+      <h3>FocusBloom &mdash; Advanced version</h3>
+      <p><b>Problem:</b> Students need more than a timer to organise study tasks, track progress and stay motivated.</p>
+      <p><b>Solution:</b> The upgraded FocusBloom combines local data storage, cloud-based community sharing, motivational quotes retrieved from an external API and location features when a focus session is completed.</p>
+      <p><b>Lessons learned:</b> This project helped me practise integrating Room Database, Firebase Firestore, Retrofit and GPS location services into one Android application. I also learned to test data flow across devices and verify that information was stored locally and remotely.</p>
+
+      <h4>Project 2 feature evidence</h4>
+      <div class="screenshot-gallery" aria-label="Project 2 feature screenshots">
+       <figure class="screenshot-item">
+        <img src="project2-api-quote-a.png" alt="Daily Motivation screen showing a quote retrieved from the API" loading="lazy">
+        <figcaption><strong>Figure 1: Daily Motivation – API Response</strong>The Daily Motivation screen displays a motivational quote and its author retrieved through the ZenQuotes REST API.</figcaption>
+       </figure>
+       <figure class="screenshot-item">
+        <img src="project2-api-quote-b.png" alt="Daily Motivation screen showing a different quote after refresh" loading="lazy">
+        <figcaption><strong>Figure 2: Refreshing the API Content</strong>A different quote appears after selecting “Get Another Quote”, demonstrating that the screen can display changing API content.</figcaption>
+       </figure>
+       <figure class="screenshot-item">
+        <img src="project2-community-garden-emulators.png" alt="Community Garden running on two Android emulators" loading="lazy">
+        <figcaption><strong>Figure 3: Community Garden on Two Emulators</strong>The Community Garden screen displays shared achievements and study-time information, demonstrating the cloud-sharing feature across test devices.</figcaption>
+       </figure>
+       <figure class="screenshot-item">
+        <img src="project2-firestore-console.png" alt="Firebase Firestore achievements collection and document fields" loading="lazy">
+        <figcaption><strong>Figure 4: Firebase Firestore Data</strong>The Firestore console shows the achievements collection and stored fields such as user name, message, study minutes and timestamp.</figcaption>
+       </figure>
+       <figure class="screenshot-item">
+        <img src="lab5-database-inspector.png" alt="Room Database Inspector showing completed sessions table" loading="lazy">
+        <figcaption><strong>Figure 5: Room Local Persistence</strong>Android Studio Database Inspector shows records in the completed_sessions table, providing evidence that completed sessions are stored locally.</figcaption>
+       </figure>
+      </div>
+
+<figure class="screenshot-item">
+  <img src="project2-gps-location.png" alt="FocusBloom Session Summary showing completed sessions with retrieved GPS location" loading="lazy">
+  <figcaption><strong>Project 2 Figure: GPS Location Integration</strong>The Session Summary displays completed focus sessions with a retrieved location address, demonstrating that location information is associated with completed sessions and displayed in the app.</figcaption>
+</figure>
+
+      <p class="section-note"><b>Sensor integration:</b> FocusBloom uses the device's GPS/location service to obtain location information and associate it with a completed focus session. The GPS demonstration and implementation are included in the Project 2 VSR.</p>
+
+      <div class="video">
+       <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/RHLwo8eHMh8" title="Project 2 FocusBloom VSR"></iframe>
+      </div>
+      <a class="btn alt" href="https://youtu.be/RHLwo8eHMh8?si=SlW2SxtqQc6CK_cQ" rel="noopener" target="_blank">Open Project 2 VSR</a>
+      <p class="project-links">
+       <a class="btn" href="https://github.com/aunihasnan/A213605_Auni_Norizal_Project2" rel="noopener" target="_blank">View Project 2 GitHub Repository</a>
       </p>
+      <p class="note">Project 2 source code and setup information are available in the GitHub repository.</p>
      </article>
     </div>
     <article class="card sdg" style="margin-top:18px">
@@ -591,7 +630,19 @@
       <div class="screenshot-gallery" aria-label="Lab screenshots">
 <figure class="screenshot-item"><img src="lab3-about-cards.png" alt="Figure 1: Custom Theme and Card Layout" loading="lazy"><figcaption><strong>Figure 1: Custom Theme and Card Layout</strong>The About screen demonstrates the pink colour palette, typography hierarchy, rounded shapes and separate FAQ cards.</figcaption></figure>
 </div>
-<p class="section-note">Evidence shown: custom colour theme, typography, rounded shapes and FAQ Card layouts. The screenshot gallery does not claim to demonstrate the separate animation task.</p>
+
+<div class="screenshot-gallery" aria-label="Additional Lab 3 evidence">
+  <figure class="screenshot-item">
+    <img src="lab3-sprout-animation.png" alt="FocusBloom sprout animation during an active focus session" loading="lazy">
+    <figcaption><strong>Figure 2: Sprout Animation During a Focus Session</strong>The sprout illustration is shown during an active countdown. Its gentle pulsing or expanding-and-contracting movement is demonstrated in the Project video; this still image captures one moment of that animation.</figcaption>
+  </figure>
+  <figure class="screenshot-item">
+    <img src="lab3-cancel-confirmation.png" alt="Cancel focus session confirmation dialog" loading="lazy">
+    <figcaption><strong>Figure 3: Material Design Confirmation Dialog</strong>A confirmation dialog appears when the user chooses to cancel an active focus session, offering options to continue focusing or confirm cancellation.</figcaption>
+  </figure>
+</div>
+
+<p class="section-note">Evidence shown: custom colour theme, typography, rounded shapes, FAQ Card layouts, the sprout's pulsing animation during an active focus session, and a confirmation dialog. The still image captures one moment of the sprout animation; its movement should be demonstrated in the video.</p>
 <div class="video">
        <iframe allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/2KEz6hjjE2o" title="Lab 3 Material Design video">
        </iframe>
@@ -709,10 +760,13 @@
        </iframe>
       </div>
       <a class="btn alt" href="https://youtu.be/G0IiKF7sOFs" rel="noopener" target="_blank">
-       Open Project 1 Video
+       Open Project 1 VSR
       </a>
       <p class="note">
-       Project 1 source code was submitted as a ZIP file through Google Drive.
+       Project 1 source code is available in the Google Drive folder below.
+      </p>
+      <p class="project-links">
+       <a class="btn alt" href="https://drive.google.com/drive/folders/1P4d2QZCd3Vcj8txz2W99B9ZhEuLvgbkf?usp=drive_link" rel="noopener" target="_blank">Open Project 1 Source Code</a>
       </p>
      </article>
      <article class="card">
@@ -748,7 +802,7 @@
        View on GitHub
       </a>
       <p class="project-links">
-       <a class="btn alt" href="https://youtu.be/RHLwo8eHMh8?si=SlW2SxtqQc6CK_cQ" rel="noopener" target="_blank">Open Project 2 Video</a>
+       <a class="btn alt" href="https://youtu.be/RHLwo8eHMh8?si=SlW2SxtqQc6CK_cQ" rel="noopener" target="_blank">Open Project 2 VSR</a>
       </p>
       <p class="note">Project 2 source code and setup information are available in the GitHub repository.</p>
      </article>
@@ -880,7 +934,7 @@
   </main>
   <footer>
    <b>
-    Auni Fatinah Binti Nor Hasnan 
+    Auni Fatinah Binti Nor Hasnan
    </b>
    <br/>
    Matric No. A213605 &middot; Bachelor of Computer Science &middot; TM2213
