@@ -120,5 +120,3 @@ The project is organised into different components to support application develo
 - `gradle/` – Gradle wrapper files and configuration.
 
 ---
-
-**FocusBloom – Grow Your Focus, One Session at a Time.**
