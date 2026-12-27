@@ -1,60 +1,124 @@
-# A213605_Auni_Norizal_Project2
-FocusBloom: A Study Productivity Application using Kotlin and Jetpack Compose
+# FocusBloom – Project 2
 
-FocusBloom is a study productivity app developed for the Mobile Application Programming course. The idea behind this app is to help students manage their study tasks, stay focused and keep track of their study progress.
+**Student Name:** Auni Fatinah Binti Nor Hasnan  
+**Matric Number:** A213605  
+**Course:** TM2213 – Mobile Application Programming  
+**Instructor:** Norizal  
+**SDG Theme:** SDG 4 – Quality Education
 
-This project is developed based on SDG 4: Quality Education, with the aim of encouraging better study habits and making learning more organised and enjoyable.
+---
 
-**Features**
+## 1. Project Description
 
-**Home** – Main page to access the app's features.
+FocusBloom is an Android productivity and study management application developed to support students in building better study habits and improving their learning experience.
 
-**Summary** – View completed study sessions and study progress.
+The application uses the Pomodoro technique to encourage focused study sessions, allowing students to manage their study time, organise tasks, monitor their progress and stay motivated throughout their learning journey.
 
-**Planner** – Organise study schedules.
+This Project 2 version extends the original FocusBloom application developed in Project 1 by introducing local database persistence, cloud integration, public REST API integration and GPS functionality.
 
-**Tasks** – Add and manage study tasks.
+The application aims to support **Sustainable Development Goal 4 (SDG 4): Quality Education** by encouraging effective learning habits, self-discipline and better time management among students.
 
-**Collection** – Collect flowers by completing focus sessions.
+## 2. SDG Theme – SDG 4: Quality Education
 
-**Community Garden** – Share study achievements with others.
+FocusBloom supports SDG 4 by providing students with digital tools to improve their study routines and learning productivity.
 
-**Daily Motivation** – Get motivational quotes.
+The application encourages:
+- Consistent and focused study habits through the Pomodoro technique.
+- Better organisation of academic tasks and study schedules.
+- Self-monitoring of completed study sessions.
+- Motivation and positive learning experiences through daily motivational quotes.
+- A collaborative learning environment through the Community Garden feature.
 
-**About** – Information about FocusBloom.
+## 3. Main Features
 
-**Technologies Used**
+### 3.1 Focus Timer
+- Pomodoro-based study timer.
+- Allows users to start and complete focused study sessions.
+- Displays study session summaries.
 
--Kotlin
+### 3.2 Study Planner and Task Management
+- Create and manage study tasks.
+- Organise academic activities.
+- Track study task progress.
 
--Jetpack Compose
+### 3.3 Local Database – Room
+- Stores study tasks and completed study sessions locally.
+- Preserves records even after the application is closed.
+- Stores completed session information, including study duration and location details.
 
--Room Database
+### 3.4 Cloud Integration – Firebase Firestore
+- Stores study achievements in Firebase Firestore.
+- Displays shared study achievements through the Community Garden feature.
+- Supports cloud-based data retrieval.
 
--Firebase Firestore
+### 3.5 Public REST API – Retrofit
+- Integrates the ZenQuotes public API.
+- Retrieves random motivational quotes.
+- Displays quotes and their authors in the Daily Motivation screen.
 
--Retrofit
+### 3.6 GPS and Location Services
+- Uses the device's location service to retrieve the user's current location.
+- Obtains location information when completing a study session.
+- Saves available location details together with completed session records in the local database.
 
--ZenQuotes API
+### 3.7 Additional Screens
+The application includes the following screens:
+1. Home
+2. Session Summary
+3. Study Planner
+4. My Study Tasks
+5. Collection
+6. Community Garden
+7. Daily Motivation
+8. About
 
--GPS / Location Services
+## 4. Technologies Used
 
-**Setup**
+| Technology | Purpose |
+|---|---|
+| Kotlin | Main programming language |
+| Android Studio | Development environment |
+| Jetpack Compose | User interface development |
+| Room Database | Local data persistence |
+| Firebase Firestore | Cloud data storage |
+| Retrofit | REST API integration |
+| ZenQuotes API | Motivational quote retrieval |
+| Fused Location Provider | GPS and location services |
+| Android Emulator | Application testing |
 
-1.Clone or download this repository.
+## 5. Setup Instructions
 
-2.Open the project in Android Studio.
+### Prerequisites
+- Android Studio
+- Android SDK
+- Kotlin support
+- Internet connection
+- Android Emulator or Android device
 
-3.Allow Gradle to sync.
+### Installation
 
-4.Configure your own Firebase project and place the required google-services.json file inside the app folder.
+1. Clone or download this repository.
+2. Open Android Studio.
+3. Select **Open** and choose the downloaded project folder.
+4. Allow Gradle to sync and download the required dependencies.
+5. Configure Firebase using your own Firebase project configuration.
+6. Ensure that the required Firebase Firestore service is enabled.
+7. Check the application's location permissions when running the application.
+8. Select an Android Emulator or connected Android device.
+9. Click **Run** to build and launch FocusBloom.
 
-5.Run the application using an Android emulator or Android device.
+**Note:** Firebase configuration files and credentials must be configured separately where required. Do not upload private API keys or sensitive configuration files to a public repository.
 
-Note: Firebase configuration is not included in this repository. An internet connection is required for Firebase and API features.
+## 6. Project Structure
 
-Course: TM2213 Mobile Application Programming
+The project is organised into different components to support application development and data management.
 
-Project: Project 2 – Advanced Data, APIs & Sensor Integration
+- `app/` – Main Android application module.
+- `app/src/main/java/` – Kotlin source code.
+- `app/src/main/res/` – Application resources.
+- `app/src/main/AndroidManifest.xml` – Application configuration and permissions.
+- `gradle/` – Gradle wrapper files and configuration.
 
-SDG: SDG 4 – Quality Education
+---
+
+**FocusBloom – Grow Your Focus, One Session at a Time.**
